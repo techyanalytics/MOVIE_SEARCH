@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Retro Terminal Movie Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="terminal-box">
+
+    <h1>🎬 Retro Movie Search</h1>
+
+    <div class="search-row">
+        <input type="text" id="movieInput" placeholder="TYPE MOVIE NAME HERE...">
+        <button id="searchBtn" class="btn-green">SEARCH</button>
+    </div>
+
+    <p id="message" class="msg"></p>
+
+    <div id="movieCard" class="result-box hidden">
+        <img id="poster" class="poster">
+
+        <div class="text-area">
+            <h2 id="title"></h2>
+            <p id="year"></p>
+            <p id="genre"></p>
+            <p id="rating"></p>
+            <p id="director"></p>
+            <p id="actors"></p>
+            <p id="plot"></p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

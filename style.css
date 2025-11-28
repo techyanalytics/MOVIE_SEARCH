@@ -1,0 +1,89 @@
+body {
+    background: #dcdcdc;
+    font-family: "Courier New", monospace;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.terminal-box {
+    width: 700px;
+    background: white;
+    border: 3px solid black;
+    padding: 20px;
+    box-shadow: 5px 5px 0px black;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Search Bar */
+.search-row {
+    display: flex;
+    gap: 10px;
+}
+
+.search-row input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid black;
+    background: #f8f8f8;
+    font-family: inherit;
+}
+
+.btn-green {
+    padding: 10px 20px;
+    border: 2px solid black;
+    background: #38b000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btn-green:hover {
+    background: #1f8b00;
+}
+
+/* Message text */
+.msg {
+    margin-top: 10px;
+    min-height: 20px;
+    font-weight: bold;
+}
+
+/* Result Box */
+.result-box {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    border: 3px solid black;
+    background: white;
+    box-shadow: 4px 4px 0px black;
+}
+
+.poster {
+    width: 150px;
+    height: 220px;
+    border: 2px solid black;
+    object-fit: cover;
+    background: #eee;
+}
+
+.text-area h2 {
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.text-area p {
+    margin-bottom: 4px;
+}
+
+.hidden {
+    display: none;
+}
